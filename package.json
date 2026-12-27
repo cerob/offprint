@@ -1,9 +1,26 @@
 {
-	"name": "sample-obsidian-theme",
-	"version": "1.0.1",
+	"name": "offprint",
+	"version": "1.0.2",
+	"description": "Obsidian theme that reads like a journal article and exports two-column PDFs.",
+	"keywords": [
+		"obsidian",
+		"obsidian-theme",
+		"pdf",
+		"typography",
+		"academic"
+	],
+	"author": "cerob (https://github.com/cerob)",
+	"license": "MIT",
+	"homepage": "https://github.com/cerob/offprint#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/cerob/offprint.git"
+	},
+	"bugs": "https://github.com/cerob/offprint/issues",
 	"scripts": {
 		"version": "node version-bump.mjs && git add manifest.json versions.json",
-		"lint": "stylelint \"**/*.css\""
+		"lint": "stylelint \"**/*.css\"",
+		"lint:fix": "npm run lint -- --fix"
 	},
 	"devDependencies": {
 		"stylelint": "^17.0.0",
