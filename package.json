@@ -1,6 +1,6 @@
 {
 	"name": "offprint",
-	"version": "1.0.2",
+	"version": "1.0.3",
 	"description": "Obsidian theme that reads like a journal article and exports two-column PDFs.",
 	"keywords": [
 		"obsidian",

@@ -251,6 +251,11 @@ body {
 	}
 }
 
+/* Sit the link icon on the baseline, whichever font the text uses. */
+.external-link {
+	background-position-y: calc(100% - 0.18em);
+}
+
 /* Let bare web addresses break, so justified lines stay even. */
 .external-link:not([aria-label]) {
 	word-break: break-all;
