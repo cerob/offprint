@@ -39,9 +39,9 @@ Footnotes appear as numbered citations, such as [1].
 
 The `sample` folder has a complete note to try.
 
-## Accent colour
+## Accent color
 
-Links, citations, tags, checkboxes and buttons are grey by default. To use your own colour, go to **Settings -> Appearance -> Accent color**. Pick a darker colour for light mode or a lighter one for dark mode, so links stay easy to read.
+Links, citations, tags, checkboxes and buttons are grey by default. To use your own color, go to **Settings -> Appearance -> Accent color**. Pick a darker color for light mode or a lighter one for dark mode, so links stay easy to read.
 
 ## Options
 
