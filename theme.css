@@ -426,6 +426,11 @@ body {
 			column-span: all;
 		}
 	}
+
+	/* Keep small figures centred; in PDFs they otherwise sit to the left. */
+	.print [data-callout="figure"] > .callout-content {
+		flex-direction: column;
+	}
 }
 
 /* 9. Accessibility ------------------------------------------------------- */
