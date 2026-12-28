@@ -2,7 +2,7 @@
 
 Read your notes like a journal article, and export them as a two-column PDF.
 
-![A note in Offprint](screenshots/screenshot.png)
+![A note in Offprint](screenshots/screenshot.webp)
 
 An offprint is a separate printing of a single journal article. This theme sets notes in a Palatino-style text face with sans-serif headings, abstracts and captions, in black, white and grey. Color appears only in code, highlights, and callouts that report a problem. Dark mode uses the same greys, reversed.
 
@@ -12,7 +12,7 @@ Inspired by the typography of two-column engineering journals. Not affiliated wi
 
 Use **Export to PDF** as usual. You get two columns, a full-width title and abstract, and page numbers. The theme sets its own page margins, so the Margin option in the export window has no effect.
 
-![The first page of an exported PDF](screenshots/pdf.png)
+![The first page of an exported PDF](screenshots/pdf.webp)
 
 ## Writing with it
 
